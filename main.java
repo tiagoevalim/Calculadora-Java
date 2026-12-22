@@ -5,9 +5,7 @@ public class main {
 
     public static void main(String[] args) {
         System.setOut(new java.io.PrintStream(System.out, true, java.nio.charset.StandardCharsets.UTF_8));
-        System.out.println("Olá, mundo!");
         int opcao;
-
         Scanner sc = new Scanner(System.in);
         do {
             System.out.println("=======================================");
@@ -28,7 +26,7 @@ public class main {
             }
             if (opcao == 5) {
                 int valorc;
-                 System.out.println("Insira o valor da tabuada");
+                System.out.println("Insira o valor da tabuada");
                 valorc = sc.nextInt();
                 for (int i = 1; i <= 10; i++) {
                     System.out.printf("%d X %d = %d%n", valorc, i, (valorc * i));
@@ -40,45 +38,44 @@ public class main {
             if (opcao == 0) {
                 break;
             }
-                double valorA;
-                double valorB;
-                double resultado;
-                System.out.println("Insira o primeiro valor");
-                valorA = sc.nextDouble();
-                System.out.println("Insira o segundo valor");
-                valorB = sc.nextDouble();
-                switch (opcao) {
-                    case 1:
-                        resultado = valorA + valorB;
-                        System.out.printf("Resultado da soma é %.2f%n", resultado);
-                        break;
-                    case 2:
-                        resultado = valorA - valorB;
+            double valorA;
+            double valorB;
+            double resultado;
+            System.out.println("Insira o primeiro valor");
+            valorA = sc.nextDouble();
+            System.out.println("Insira o segundo valor");
+            valorB = sc.nextDouble();
+            switch (opcao) {
+                case 1:
+                    resultado = valorA + valorB;
+                    System.out.printf("Resultado da soma é %.2f%n", resultado);
+                    break;
+                case 2:
+                    resultado = valorA - valorB;
+                    System.out.printf("Resultado da soma é %.2f%n", resultado);
+
+                    break;
+                case 3:
+                    resultado = valorA * valorB;
+                    System.out.printf("Resultado da soma é %.2f%n", resultado);
+                    break;
+                case 4:
+                    if (valorB == 0) {
+                        System.out.println("resultado da divisão invalido");
+                    } else {
+                        resultado = valorA / valorB;
                         System.out.printf("Resultado da soma é %.2f%n", resultado);
 
-                        break;
-                    case 3:
-                        resultado = valorA * valorB;
-                        System.out.printf("Resultado da soma é %.2f%n", resultado);
-                        break;
-                    case 4:
-                        if (valorB == 0) {
-                            System.out.println("resultado da divisão invalido");
-                        } else {
-                            resultado = valorA / valorB;
-                            System.out.printf("Resultado da soma é %.2f%n", resultado);
-
-                        }
-                        break;
-                    default:
-                        System.out.println("opção invalida");
-                }
-
+                    }
+                    break;
+                default:
+                    System.out.println("opção invalida");
             }
-            while (opcao != 0);
 
-            sc.close();
+        } while (opcao != 0);
 
-        }
-
+        sc.close();
+        System.out.println("adeus");
     }
+
+}
