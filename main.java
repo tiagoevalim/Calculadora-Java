@@ -75,7 +75,7 @@ public class main {
         } while (opcao != 0);
 
         sc.close();
-        System.out.println("adeus");
+       
     }
 
 }
